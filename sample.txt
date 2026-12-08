@@ -1,0 +1,5 @@
+Artificial Intelligence is an important field of computer science.
+
+Python is one of the popular programming languages used in AI.
+
+RAG stands for Retrieval-Augmented Generation.

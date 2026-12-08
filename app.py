@@ -8,8 +8,21 @@ st.markdown("""
 <style>
 #MainMenu, footer {visibility: hidden;}
 .block-container {max-width: 820px; padding-top: 2rem;}
-[data-testid="stChatMessage"] {border-radius: 14px; padding: 0.9rem 1rem; margin-bottom: 0.5rem;}
-[data-testid="stSidebar"] .stButton button {border-radius: 10px;}
+h1, h2, h3, h4 {color: #D4AF37 !important;}
+[data-testid="stSidebar"] {border-right: 1px solid #3a3320;}
+[data-testid="stChatMessage"] {
+    border-radius: 14px; padding: 0.9rem 1rem; margin-bottom: 0.5rem;
+    background: #141414; border: 1px solid #2a2415;
+}
+.stButton button, .stDownloadButton button {
+    border-radius: 10px; border: 1px solid #D4AF37;
+    background: transparent; color: #D4AF37;
+}
+.stButton button:hover, .stDownloadButton button:hover {
+    background: #D4AF37; color: #0A0A0A; border-color: #D4AF37;
+}
+[data-testid="stChatInput"] {border: 1px solid #D4AF37; border-radius: 12px;}
+a {color: #D4AF37 !important;}
 </style>
 """, unsafe_allow_html=True)
 
